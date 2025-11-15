@@ -1,0 +1,147 @@
+/* ======== General Styles ======== */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #d3d3d3, #000000);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+/* ======== Login Box ======== */
+.login-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    padding: 60px 50px;
+    border-radius: 40px;
+    box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+    transition: 0.3s ease-in-out;
+    width: 380px;
+    text-align: center;
+}
+
+.login-box:hover {
+    transform: translateY(-5px);
+}
+
+/* ======== Heading ======== */
+.login-box h1 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    color: #ffe760;
+    letter-spacing: 1px;
+}
+
+/* ======== Form ======== */
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: 600;
+    color: #fff;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    transition: 0.3s ease;
+}
+
+input[type="text"]::placeholder,
+input[type="password"]::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 8px #ffe760;
+}
+
+/* ======== Button ======== */
+.btn {
+    background: #d8d7d7;
+    color: #000;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    background: #ffe600;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* ======== Error Message ======== */
+.error-message {
+    background-color: rgba(255, 50, 50, 0.2);
+    color: #ffcccc;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* ======== Info Text ======== */
+.login-info {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.back-link {
+    display: block;
+    margin-top: 10px;
+    color: #ffe760;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.back-link:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* ======== Responsive ======== */
+@media (max-width: 480px) {
+    .login-box {
+        width: 90%;
+        padding: 40px 30px;
+    }
+
+    .login-box h1 {
+        font-size: 20px;
+    }
+
+    .btn {
+        padding: 10px;
+    }
+}
